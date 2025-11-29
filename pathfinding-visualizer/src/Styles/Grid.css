@@ -1,0 +1,62 @@
+.grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid-row {
+  display: flex;
+}
+
+.node {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #ccc;
+  background-color: white;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  outline: none; 
+}
+
+.node:hover {
+  background-color: #f0f0f0;
+}
+
+.node:focus {
+  outline: 2px solid #000;
+}
+
+.node-start {
+  background-color: green;
+  cursor: grab; 
+}
+
+.node-end {
+  background-color: red;
+  cursor: grab;
+}
+
+.node-wall {
+  background-color: black;
+  cursor: pointer;
+}
+
+.node-visited {
+  background-color: #add8e6;
+}
+
+.node-shortest-path {
+  background-color: yellow;
+}
+
+.visualize-btn {
+  margin: 10px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.visualize-btn:hover {
+  background-color: #ddd;
+}

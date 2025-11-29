@@ -1,0 +1,29 @@
+.node {
+  width: 25px;
+  height: 25px;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  transition: background-color 0.2s;
+}
+.node-start {
+  background-color: green;
+}
+
+.node-end {
+  background-color: red;
+}
+
+.node-wall {
+  background-color: black;
+}
+
+.node-visited {
+  background-color: #a0d2eb;
+  transition: background-color 0.1s ease-in;
+}
+
+.node-shortest-path {
+  background-color: yellow;
+  transition: background-color 0.2s ease-in;
+}
